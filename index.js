@@ -1,7 +1,5 @@
 (async function(codioIDE, window) {
-
-  const systemPrompt = "You must answer concisely and to the point"
-  codioIDE.coachBot.register("iNeedHelpButton", "Show CoachBot context", onButtonPress)
+  codioIDE.coachBot.register("showContext", "Show CoachBot context", onButtonPress)
   async function onButtonPress() {
     const context = await codioIDE.coachBot.getContext()
     await codioIDE.coachBot.write("Test 1634")
